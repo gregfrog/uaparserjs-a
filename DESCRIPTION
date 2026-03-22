@@ -9,6 +9,7 @@ Authors@R: c(
     person("Lindsey", "Simon", role = "aut", comment = "uap-core"),
     person("Tobie", "Langel", role = "aut", comment = "uap-core"),
     person("Colman", "Humphrey", role = "ctb"))
+Maintainer: Greg Hunt <greg@firmansyah.com>
 Description: Despite there being a section in RFC 7231
     <https://datatracker.ietf.org/doc/html/rfc7231#section-5.5.3> defining a suggested
     structure for 'User-Agent' headers this data is notoriously difficult
